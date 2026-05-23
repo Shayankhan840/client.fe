@@ -10,8 +10,14 @@ const home = () => {
         item.title.toLowerCase().includes(search.toLowerCase()))
 
     return (
-      
-            <div className='p-5 flex justify-between flex-wrap gap-4 mt-18'>
+        <div className="main pt-22 lg:pt-0">
+            <div className=' pt-25
+  px-2
+  flex
+  flex-wrap
+  justify-center
+  gap-4 
+  '>
 
                 {
                     filterProducts.map((product) => (
@@ -20,7 +26,7 @@ const home = () => {
                 },
 
             </div>
-       
+        </div>
     )
 }
 
