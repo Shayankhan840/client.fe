@@ -20,8 +20,8 @@ const Navbar = () => {
       <div className="flex flex-col gap-4 lg:flex-row lg:justify-between lg:items-center">
 
         {/* Logo */}
-        <h1 className=" flex font-bold text-2xl sm:text-3xl text-black text-center lg:text-left">
-          SN |<p className="font-normal text-amber-50"> Store</p>
+        <h1 className=" flex font-bold text-2xl sm:text-3xl text-black ">
+          SN|<p className="font-normal text-amber-50"> Store</p>
         </h1>
 
         {/* Total */}
@@ -39,7 +39,7 @@ const Navbar = () => {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search product"
-              className="outline-none bg-amber-100 
+              className="outline-none bg-amber-50 
               w-full sm:w-[400px] lg:w-[500px]
               rounded-2xl px-4 py-2 text-black"
             />

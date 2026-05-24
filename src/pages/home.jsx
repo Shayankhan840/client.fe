@@ -10,12 +10,12 @@ const home = () => {
         item.title.toLowerCase().includes(search.toLowerCase()))
 
     return (
-        <div className="main pt-22 lg:pt-0">
+        <div className="main pt-22 lg:pt-0 px-5">
             <div className=' pt-25
   px-2
   flex
   flex-wrap
-  justify-center
+  justify-between
   gap-4 
   '>
 

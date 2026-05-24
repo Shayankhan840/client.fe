@@ -9,13 +9,13 @@ const Card = (props) => {
     <div
       className="
       w-full 
-      sm:w-[280px] 
+      sm:w-70
       bg-sky-500 
       p-3 
       rounded-2xl 
       flex 
       flex-col 
-      justify-between
+     
       gap-3
     "
     >
