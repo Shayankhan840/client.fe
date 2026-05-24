@@ -1,6 +1,7 @@
 import React from "react";
 import { useContext } from "react";
 import { CartContext } from "../context/CartContext";
+import { getProducts } from "../services/getProducts";
 
 const Card = (props) => {
   const { addToCart } = useContext(CartContext);
@@ -15,14 +16,14 @@ const Card = (props) => {
       rounded-2xl 
       flex 
       flex-col 
-     
+      justify-between
       gap-3
     "
     >
       {/* Image */}
       <div className="img">
         <img
-          src={props.img}
+          src={`http://localhost:3000${item.img}`}
           alt=""
           className="rounded-2xl w-full h-48 object-cover"
         />

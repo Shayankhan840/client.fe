@@ -1,33 +1,46 @@
-import React from 'react'
-import { useContext } from 'react'
-import products from '../mock/products'
-import Card from '../components/card'
-import { SearchContext } from '../context/searchContext'
-const home = () => {
-    const { search } = useContext(SearchContext);
+import React, { useContext, useEffect, useState } from "react";
+import Card from "../components/card";
+import { SearchContext } from "../context/searchContext";
+import { getProducts } from "../services/getProducts";
 
-    const filterProducts = products.filter((item) =>
-        item.title.toLowerCase().includes(search.toLowerCase()))
+const Home = () => {
 
-    return (
-        <div className="main pt-22 lg:pt-0 px-5">
-            <div className=' pt-25
-  px-2
-  flex
-  flex-wrap
-  justify-between
-  gap-4 
-  '>
+   const { search } = useContext(SearchContext);
 
-                {
-                    filterProducts.map((product) => (
-                        <Card key={product.id} title={product.title} price={product.price} detail={product.detail} id={product.id} img={product.img} />
-                    ))
-                },
+   const [products, setProducts] = useState([]);
 
-            </div>
-        </div>
-    )
-}
+   useEffect(() => {
 
-export default home
+      getProducts().then((data) => {
+         setProducts(data);
+      });
+
+   }, []);
+
+   const filterProducts = products.filter((item) =>
+      item.title.toLowerCase().includes(search.toLowerCase())
+   );
+
+   return (
+      <div className="main pt-22 lg:pt-0 px-5">
+
+         <div className="pt-25 px-2 flex flex-wrap justify-between gap-4">
+
+            {filterProducts.map((product) => (
+               <Card
+                  key={product.id}
+                  title={product.title}
+                  price={product.price}
+                  detail={product.detail}
+                  id={product.id}
+                  img={product.img}
+               />
+            ))}
+
+         </div>
+
+      </div>
+   );
+};
+
+export default Home;

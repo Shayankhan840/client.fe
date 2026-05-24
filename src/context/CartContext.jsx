@@ -3,7 +3,6 @@ import { createContext, useState, useEffect } from "react";
 export const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
-    const [totalCart, setTotalCart] = useState(0);
     const [cart, setCart] = useState(() => {
         const storedCart = localStorage.getItem("cart");
         return storedCart ? JSON.parse(storedCart) : [];
