@@ -21,7 +21,7 @@ const Navbar = () => {
 
         {/* Logo */}
         <h1 className=" flex font-bold text-2xl sm:text-3xl text-black ">
-          SN|<p className="font-normal text-amber-50"> Store</p>
+          SN | <p className="font-normal text-amber-50">  Store</p>
         </h1>
 
         {/* Total */}
@@ -83,7 +83,7 @@ const Navbar = () => {
                 }
               >
                 Carts
-                <FaCartShopping className="text-black" />
+                <FaCartShopping className=" flex text-black w-6 h-7 justify-center items-center mt-1" />
               </NavLink>
             </li>
 
