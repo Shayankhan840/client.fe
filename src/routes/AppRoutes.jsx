@@ -5,13 +5,11 @@ import {
 } from "react-router-dom";
 
 import Navbar from "../components/Navbar";
-
+import LoginPage from "../pages/loginPage";
 import Home from "../pages/home";
 import Contact from "../pages/contact";
 import Carts from "../pages/carts";
 
-
-// Layout
 const Layout = () => {
   return (
     <>
@@ -20,16 +18,15 @@ const Layout = () => {
     </>
   );
 };
-
-
-// Router
+// Layout
+const AuthLayout = () => {
+  return <Outlet />;
+};
 const router = createBrowserRouter([
   {
     path: '/',
     element: <Layout />,
-
     children: [
-
       {
         index: true,
         element: <Home />
@@ -38,16 +35,24 @@ const router = createBrowserRouter([
         path: 'carts',
         element: <Carts />
       },
-
       {
         path: 'contact',
         element: <Contact />
       }
+    ]
+  },
 
+  {
+    path: '/ ',
+    element: <AuthLayout />,
+    children: [
+      {
+        path: 'login',
+        element: <LoginPage />
+      }
     ]
   }
 ]);
-
 
 // AppRoutes Component
 const AppRoutes = () => {

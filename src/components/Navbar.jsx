@@ -5,14 +5,15 @@ import { FaCartShopping } from "react-icons/fa6";
 import { SearchContext } from "../context/searchContext";
 import { CartContext } from "../context/CartContext";
 
+
 const Navbar = () => {
   const { search, setSearch } = useContext(SearchContext);
   const { totalOfCart } = useContext(CartContext);
 
   const location = useLocation();
-
   const isHome = location.pathname === "/";
   const isCart = location.pathname === "/carts";
+
 
   return (
     <div className="w-full bg-slate-700 p-4 text-white fixed top-0 z-50">
@@ -86,6 +87,16 @@ const Navbar = () => {
                 <FaCartShopping className=" flex text-black w-6 h-7 justify-center items-center mt-1" />
               </NavLink>
             </li>
+
+            <NavLink
+              to="/login"
+              className={({ isActive }) =>
+                `font-medium text-lg sm:text-2xl px-3 py-2 rounded-lg transition-all duration-300
+                  ${isActive ? "bg-blue-300 text-black" : ""}`
+              }
+            >
+              login
+            </NavLink>
 
           </ul>
         </nav>
