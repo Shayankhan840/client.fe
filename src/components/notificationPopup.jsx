@@ -6,6 +6,6 @@ const NotificationPopup = ({ message }) => {
             {message}
         </div>
     )
-}
+} 
 
 export default NotificationPopup

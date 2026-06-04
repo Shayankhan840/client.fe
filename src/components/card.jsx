@@ -23,7 +23,7 @@ const Card = (props) => {
       {/* Image */}
       <div className="img">
         <img
-          src={`http://localhost:3000${props.img}`}
+          src={`http://localhost:5000${props.img}`}
           alt=""
           className="rounded-2xl w-full h-48 object-cover"
         />

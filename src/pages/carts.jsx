@@ -1,5 +1,5 @@
 import React from "react";
-import { useContext,useState } from "react";
+import { useContext, useState } from "react";
 import { CartContext } from "../context/CartContext";
 import ConfirmPopup from "../components/confirmationPopup";
 import NotificationPopup from '../components/notificationPopup'
@@ -73,7 +73,7 @@ const Carts = () => {
           onConfirm={() => {
             removeFromCart(selectedId);
             setShowConfirm(false);
-            
+
           }}
           onCancel={() => setShowConfirm(false)}
         />

@@ -43,7 +43,7 @@ const router = createBrowserRouter([
   },
 
   {
-    path: '/ ',
+    path: '/',
     element: <AuthLayout />,
     children: [
       {
