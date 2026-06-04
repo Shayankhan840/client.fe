@@ -8,7 +8,7 @@ const Contact = () => {
   const [message, setMessage] = useState("");
 
   const handleSubmit = async (e) => {
-    e.preventDefault();
+    // e.preventDefault();
     const formData = { name, email, subject, message };
     const res = await submitContactForm(formData);
     console.log(res);
